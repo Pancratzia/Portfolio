@@ -951,3 +951,16 @@ html[lang="es"] .nav-actions .project-action.small .action-icon { display: none;
 .cookie-settings{background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer}
 .cookie-settings:hover,.cookie-settings:focus-visible{color:#fff}
 @media(max-width:600px){.cookie-banner{left:16px;bottom:16px}}
+
+/* Portfolio grouped by platform */
+.platform-group + .platform-group { margin-top: 72px; }
+.platform-group[hidden] { display: none; }
+.platform-head { display: flex; justify-content: space-between; align-items: end; gap: 24px; padding-bottom: 18px; margin-bottom: 30px; border-bottom: 1px solid var(--line); }
+.platform-head h2 { margin: 0 0 6px; font-size: clamp(1.7rem, 3.4vw, 2.4rem); }
+.platform-head p { margin: 0; color: var(--muted); }
+.platform-head .text-link { margin-left: 6px; }
+.platform-count { white-space: nowrap; font-size: .85rem; }
+.platform-tag { display: inline-block; margin: 0 0 8px; padding: 3px 10px; border-radius: 30px; font-size: .72rem; font-weight: 750; letter-spacing: .02em; border: 1px solid currentColor; }
+.platform-webflow { color: #4353ff; }
+.platform-wordpress { color: #21759b; }
+@media (max-width: 760px) { .platform-head { flex-direction: column; align-items: start; gap: 8px; } .platform-group + .platform-group { margin-top: 52px; } }

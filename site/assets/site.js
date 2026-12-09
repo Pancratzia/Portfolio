@@ -58,6 +58,12 @@ filters.forEach((button) => {
     }
     const noun = isSpanish ? 'proyecto' : 'project';
     resultCount.textContent = matching.length + ' ' + noun + (matching.length === 1 ? '' : 's');
+    document.querySelectorAll('[data-platform-group]').forEach((group) => {
+      const visible = group.querySelectorAll('.archive-card:not([hidden])').length;
+      group.hidden = visible === 0;
+      const count = group.querySelector('.platform-count');
+      if (count) count.textContent = visible + ' ' + noun + (visible === 1 ? '' : 's');
+    });
     window.ScrollTrigger?.refresh();
   });
 });
