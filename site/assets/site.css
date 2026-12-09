@@ -960,7 +960,4 @@ html[lang="es"] .nav-actions .project-action.small .action-icon { display: none;
 .platform-head p { margin: 0; color: var(--muted); }
 .platform-head .text-link { margin-left: 6px; }
 .platform-count { white-space: nowrap; font-size: .85rem; }
-.platform-tag { display: inline-block; margin: 0 0 8px; padding: 3px 10px; border-radius: 30px; font-size: .72rem; font-weight: 750; letter-spacing: .02em; border: 1px solid currentColor; }
-.platform-webflow { color: #4353ff; }
-.platform-wordpress { color: #21759b; }
 @media (max-width: 760px) { .platform-head { flex-direction: column; align-items: start; gap: 8px; } .platform-group + .platform-group { margin-top: 52px; } }
